@@ -1,0 +1,108 @@
+/* Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: #f6f6f6;
+    color: #222;
+    font-family: "Inter", Arial, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    padding: 20px; /* garante que nada encoste na borda da tela */
+}
+
+/* Card – retangular */
+.card {
+    width: 90%;
+    max-width: 700px;
+    background: #ffffff;
+    border: 2px solid #ff66b3;
+    padding: 40px; /* mais espaço interno para tudo ficar dentro da margem */
+    border-radius: 0px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15);
+}
+
+/* Header */
+header {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 18px;
+    margin-bottom: 25px;
+    text-align: center;
+}
+
+/* Logo retangular */
+.logo {
+    width: 60px;
+    height: 60px;
+    background: white;      /* fundo preto */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 0px;
+    font-family: Consolas, monospace;
+    font-weight: bold;
+    font-size: 20px;
+    color: black;          /* letra branca */
+}
+
+/* Título */
+h1 {
+    font-size: 22px;
+    color: #ff4fa6;
+}
+
+/* Texto */
+.intro {
+    margin: 12px 0 18px;
+    color: #444;
+    line-height: 1.6;
+}
+
+/* Bloco de código */
+.code-block {
+    background: #fff0f7;
+    border: 1px solid #ff66b3;
+    padding: 18px;
+    border-radius: 0px;
+    margin: 18px 0;
+    font-family: Consolas, monospace;
+    font-size: 14px;
+    color: #222;
+    white-space: pre-wrap;
+}
+
+/* Lista */
+.tasks {
+    margin-top: 15px;
+    list-style: none;
+    padding-left: 0; /* remove recuo desnecessário */
+}
+
+.tasks li {
+    padding: 6px 0;
+    font-family: Consolas, monospace;
+    line-height: 1.5;
+}
+
+.tasks li span {
+    background: #ffe0ef;
+    padding: 4px 8px;
+    border-radius: 3px;
+    color: #ff4fa6;
+}
+
+/* Footer */
+footer {
+    margin-top: 25px;
+    text-align: center;
+    border-top: 2px solid #ff66b3;
+    padding-top: 12px;
+    color: #444;
+}
